@@ -46,86 +46,86 @@
    "tag": "proxy",
    "outbounds": [
     "⚡ تلقائي — الأسرع",
-    "01 vmess 91.107.147.12",
-    "02 shadowsocks 43.154.98.199",
-    "03 shadowsocks 206.1.103.22",
-    "04 vmess 109.70.74.113",
-    "05 vmess 38.107.226.154",
-    "06 shadowsocks 8.220.81.25",
-    "07 shadowsocks 147.90.31.18",
-    "08 shadowsocks 43.160.157.206",
-    "09 shadowsocks 38.86.135.36",
-    "10 shadowsocks 15.188.83.36",
-    "11 vmess 102.177.189.101",
-    "12 shadowsocks 156.67.120.205",
-    "13 vless 216.106.187.170",
-    "14 shadowsocks 54.39.96.233",
-    "15 shadowsocks 206.1.103.111",
-    "16 shadowsocks 130.49.189.158",
-    "17 shadowsocks 34.241.13.130",
-    "18 vmess 120.48.133.162",
-    "19 shadowsocks 134.195.196.231",
-    "20 shadowsocks 18.185.110.115",
-    "21 shadowsocks 18.130.98.49",
-    "22 vmess 206.1.101.206",
-    "23 shadowsocks 51.77.53.200",
-    "24 vmess 5.101.122.59",
-    "25 shadowsocks 34.244.187.159",
-    "26 shadowsocks 15.188.78.80",
-    "27 shadowsocks 18.196.63.49",
-    "28 vmess 104.17.0.1",
-    "29 vmess v2p-us-d.ywandy.top",
-    "30 vmess 104.21.91.254",
-    "31 shadowsocks 20.164.205.35",
-    "32 shadowsocks 54.36.174.134",
-    "33 vmess 165.140.217.14",
-    "34 shadowsocks 54.194.31.254",
-    "35 shadowsocks 207.210.125.9",
-    "36 vmess 103.127.243.60",
-    "37 shadowsocks 172.104.231.229",
-    "38 hysteria2 181.214.99.162",
-    "39 vmess 190.93.246.41",
-    "40 shadowsocks 13.135.250.89",
-    "41 vmess mix2.998998.best",
-    "42 vmess akhtlal-2.povrak.ir",
-    "43 hysteria2 2a0f:5707:aaf1:11a6::1",
-    "44 vless 80.249.131.7",
-    "45 shadowsocks 108.129.118.103",
-    "46 shadowsocks 139.162.132.4",
-    "47 shadowsocks us1.ssocks.xyz",
-    "48 vless 104.19.229.21",
-    "49 vmess dashboard.ojestore.top",
-    "50 vmess 8ggixlxj2bf9.dop69.com",
-    "51 shadowsocks 54.77.246.189",
-    "52 vmess 64.204.147.213",
-    "53 hysteria2 128.140.7.223",
-    "54 vmess nldirect.mehchannel.ir",
-    "55 shadowsocks 82.38.31.203",
-    "56 shadowsocks 213.183.59.211",
-    "57 shadowsocks 138.124.90.40",
-    "58 trojan 185.126.238.84",
-    "59 hysteria2 hhhhh.apruxdomain.lol",
-    "60 shadowsocks 35.181.49.158",
-    "61 vmess 163.8.44.17",
-    "62 shadowsocks 3.251.98.238",
-    "63 shadowsocks 108.129.166.24",
-    "64 shadowsocks 216.106.178.169",
-    "65 shadowsocks 57.131.21.102",
-    "66 shadowsocks 167.88.63.59",
-    "67 shadowsocks 3.73.128.124",
-    "68 shadowsocks 35.180.57.195",
-    "69 vmess 206.1.98.53",
-    "70 shadowsocks 54.77.72.192",
-    "71 shadowsocks 20.164.203.152",
-    "72 vmess 13.140.90.123",
-    "73 vless 191.217.215.186",
-    "74 vmess 91.228.186.109",
-    "75 vless 178.208.186.7",
-    "76 vmess 109.70.74.202",
-    "77 vmess 165.154.195.38",
-    "78 vmess 104.21.230.50",
-    "79 vmess lk2w7xz-g05.jp06-jz-vm0.entry.fr0528.art",
-    "80 shadowsocks 185.93.68.214"
+    "01 shadowsocks 15.188.147.219",
+    "02 vmess 104.21.53.12",
+    "03 shadowsocks 206.1.103.120",
+    "04 trojan 51.83.186.142",
+    "05 vmess 186.190.215.48",
+    "06 vmess 134.195.196.211",
+    "07 trojan 104.16.174.46",
+    "08 shadowsocks 15.188.83.36",
+    "09 vmess 104.31.16.35",
+    "10 shadowsocks 13.135.250.89",
+    "11 shadowsocks 3.71.52.145",
+    "12 vmess 172.67.194.234",
+    "13 vmess 109.70.74.135",
+    "14 vmess 109.70.74.113",
+    "15 shadowsocks 54.77.246.189",
+    "16 vmess 198.41.212.122",
+    "17 shadowsocks 15.237.40.53",
+    "18 vmess 216.122.186.26",
+    "19 vmess haa.dashuai.cyou",
+    "20 vmess u2frxj0g13vdi0wo.v.3dns.vip",
+    "21 hysteria2 216.73.157.142",
+    "22 vmess 88.198.91.100",
+    "23 shadowsocks 51.68.206.229",
+    "24 shadowsocks 38.114.114.67",
+    "25 vmess 38.22.17.64",
+    "26 shadowsocks 47.245.180.177",
+    "27 vmess 172.67.164.123",
+    "28 shadowsocks 18.133.222.237",
+    "29 shadowsocks 52.215.77.131",
+    "30 shadowsocks 172.99.188.99",
+    "31 shadowsocks 3.8.237.6",
+    "32 shadowsocks 35.180.57.195",
+    "33 vmess 104.31.16.28",
+    "34 shadowsocks 3.65.199.234",
+    "35 vless 45.145.56.45",
+    "36 vmess defe.sync-bridge.ir",
+    "37 hysteria2 hhhhh.apruxdomain.lol",
+    "38 shadowsocks 47.254.167.157",
+    "39 shadowsocks 185.215.132.18",
+    "40 shadowsocks 185.176.204.18",
+    "41 vmess 217.217.212.17",
+    "42 shadowsocks 172.99.190.61",
+    "43 vmess mlnoydrettwe-production.up.railway.app",
+    "44 vmess alman.asasin6.ir",
+    "45 shadowsocks 158.173.199.9",
+    "46 shadowsocks 3.71.77.186",
+    "47 shadowsocks 206.1.103.22",
+    "48 vmess 109.70.74.94",
+    "49 vmess irc.jahanstar.sbs",
+    "50 trojan official.taipeicitygovernment.co.ua",
+    "51 shadowsocks 95.155.131.99",
+    "52 vmess 167.88.62.125",
+    "53 vmess 172.67.191.240",
+    "54 shadowsocks 217.217.212.18",
+    "55 shadowsocks 34.253.222.125",
+    "56 shadowsocks 3.123.6.66",
+    "57 vmess planb.mojcn.com.linuxlh.xin",
+    "58 trojan 51.91.11.29",
+    "59 shadowsocks 34.244.187.159",
+    "60 hysteria2 66.42.62.253",
+    "61 shadowsocks 163.8.44.9",
+    "62 shadowsocks 3.252.124.239",
+    "63 shadowsocks 156.67.120.205",
+    "64 shadowsocks 82.38.31.205",
+    "65 vmess ce0gedpxwou6cqon.v.3dns.vip",
+    "66 shadowsocks 3.251.64.206",
+    "67 vmess US032021.ssgreen.org",
+    "68 vmess 93.177.115.78",
+    "69 shadowsocks 8.211.14.247",
+    "70 shadowsocks 82.38.31.203",
+    "71 vmess 185.19.33.15",
+    "72 shadowsocks 168.222.66.9",
+    "73 shadowsocks 51.44.165.46",
+    "74 vmess 104.19.38.62",
+    "75 shadowsocks 13.38.77.58",
+    "76 vmess 172.67.70.22",
+    "77 vmess 95.85.233.138",
+    "78 shadowsocks 47.254.183.65",
+    "79 shadowsocks 13.40.45.212",
+    "80 vmess 129.150.61.136"
    ],
    "default": "⚡ تلقائي — الأسرع"
   },
@@ -133,130 +133,142 @@
    "type": "urltest",
    "tag": "⚡ تلقائي — الأسرع",
    "outbounds": [
-    "01 vmess 91.107.147.12",
-    "02 shadowsocks 43.154.98.199",
-    "03 shadowsocks 206.1.103.22",
-    "04 vmess 109.70.74.113",
-    "05 vmess 38.107.226.154",
-    "06 shadowsocks 8.220.81.25",
-    "07 shadowsocks 147.90.31.18",
-    "08 shadowsocks 43.160.157.206",
-    "09 shadowsocks 38.86.135.36",
-    "10 shadowsocks 15.188.83.36",
-    "11 vmess 102.177.189.101",
-    "12 shadowsocks 156.67.120.205",
-    "13 vless 216.106.187.170",
-    "14 shadowsocks 54.39.96.233",
-    "15 shadowsocks 206.1.103.111",
-    "16 shadowsocks 130.49.189.158",
-    "17 shadowsocks 34.241.13.130",
-    "18 vmess 120.48.133.162",
-    "19 shadowsocks 134.195.196.231",
-    "20 shadowsocks 18.185.110.115",
-    "21 shadowsocks 18.130.98.49",
-    "22 vmess 206.1.101.206",
-    "23 shadowsocks 51.77.53.200",
-    "24 vmess 5.101.122.59",
-    "25 shadowsocks 34.244.187.159",
-    "26 shadowsocks 15.188.78.80",
-    "27 shadowsocks 18.196.63.49",
-    "28 vmess 104.17.0.1",
-    "29 vmess v2p-us-d.ywandy.top",
-    "30 vmess 104.21.91.254",
-    "31 shadowsocks 20.164.205.35",
-    "32 shadowsocks 54.36.174.134",
-    "33 vmess 165.140.217.14",
-    "34 shadowsocks 54.194.31.254",
-    "35 shadowsocks 207.210.125.9",
-    "36 vmess 103.127.243.60",
-    "37 shadowsocks 172.104.231.229",
-    "38 hysteria2 181.214.99.162",
-    "39 vmess 190.93.246.41",
-    "40 shadowsocks 13.135.250.89",
-    "41 vmess mix2.998998.best",
-    "42 vmess akhtlal-2.povrak.ir",
-    "43 hysteria2 2a0f:5707:aaf1:11a6::1",
-    "44 vless 80.249.131.7",
-    "45 shadowsocks 108.129.118.103",
-    "46 shadowsocks 139.162.132.4",
-    "47 shadowsocks us1.ssocks.xyz",
-    "48 vless 104.19.229.21",
-    "49 vmess dashboard.ojestore.top",
-    "50 vmess 8ggixlxj2bf9.dop69.com",
-    "51 shadowsocks 54.77.246.189",
-    "52 vmess 64.204.147.213",
-    "53 hysteria2 128.140.7.223",
-    "54 vmess nldirect.mehchannel.ir",
-    "55 shadowsocks 82.38.31.203",
-    "56 shadowsocks 213.183.59.211",
-    "57 shadowsocks 138.124.90.40",
-    "58 trojan 185.126.238.84",
-    "59 hysteria2 hhhhh.apruxdomain.lol",
-    "60 shadowsocks 35.181.49.158",
-    "61 vmess 163.8.44.17",
-    "62 shadowsocks 3.251.98.238",
-    "63 shadowsocks 108.129.166.24",
-    "64 shadowsocks 216.106.178.169",
-    "65 shadowsocks 57.131.21.102",
-    "66 shadowsocks 167.88.63.59",
-    "67 shadowsocks 3.73.128.124",
-    "68 shadowsocks 35.180.57.195",
-    "69 vmess 206.1.98.53",
-    "70 shadowsocks 54.77.72.192",
-    "71 shadowsocks 20.164.203.152",
-    "72 vmess 13.140.90.123",
-    "73 vless 191.217.215.186",
-    "74 vmess 91.228.186.109",
-    "75 vless 178.208.186.7",
-    "76 vmess 109.70.74.202",
-    "77 vmess 165.154.195.38",
-    "78 vmess 104.21.230.50",
-    "79 vmess lk2w7xz-g05.jp06-jz-vm0.entry.fr0528.art",
-    "80 shadowsocks 185.93.68.214"
+    "01 shadowsocks 15.188.147.219",
+    "02 vmess 104.21.53.12",
+    "03 shadowsocks 206.1.103.120",
+    "04 trojan 51.83.186.142",
+    "05 vmess 186.190.215.48",
+    "06 vmess 134.195.196.211",
+    "07 trojan 104.16.174.46",
+    "08 shadowsocks 15.188.83.36",
+    "09 vmess 104.31.16.35",
+    "10 shadowsocks 13.135.250.89",
+    "11 shadowsocks 3.71.52.145",
+    "12 vmess 172.67.194.234",
+    "13 vmess 109.70.74.135",
+    "14 vmess 109.70.74.113",
+    "15 shadowsocks 54.77.246.189",
+    "16 vmess 198.41.212.122",
+    "17 shadowsocks 15.237.40.53",
+    "18 vmess 216.122.186.26",
+    "19 vmess haa.dashuai.cyou",
+    "20 vmess u2frxj0g13vdi0wo.v.3dns.vip",
+    "21 hysteria2 216.73.157.142",
+    "22 vmess 88.198.91.100",
+    "23 shadowsocks 51.68.206.229",
+    "24 shadowsocks 38.114.114.67",
+    "25 vmess 38.22.17.64",
+    "26 shadowsocks 47.245.180.177",
+    "27 vmess 172.67.164.123",
+    "28 shadowsocks 18.133.222.237",
+    "29 shadowsocks 52.215.77.131",
+    "30 shadowsocks 172.99.188.99",
+    "31 shadowsocks 3.8.237.6",
+    "32 shadowsocks 35.180.57.195",
+    "33 vmess 104.31.16.28",
+    "34 shadowsocks 3.65.199.234",
+    "35 vless 45.145.56.45",
+    "36 vmess defe.sync-bridge.ir",
+    "37 hysteria2 hhhhh.apruxdomain.lol",
+    "38 shadowsocks 47.254.167.157",
+    "39 shadowsocks 185.215.132.18",
+    "40 shadowsocks 185.176.204.18",
+    "41 vmess 217.217.212.17",
+    "42 shadowsocks 172.99.190.61",
+    "43 vmess mlnoydrettwe-production.up.railway.app",
+    "44 vmess alman.asasin6.ir",
+    "45 shadowsocks 158.173.199.9",
+    "46 shadowsocks 3.71.77.186",
+    "47 shadowsocks 206.1.103.22",
+    "48 vmess 109.70.74.94",
+    "49 vmess irc.jahanstar.sbs",
+    "50 trojan official.taipeicitygovernment.co.ua",
+    "51 shadowsocks 95.155.131.99",
+    "52 vmess 167.88.62.125",
+    "53 vmess 172.67.191.240",
+    "54 shadowsocks 217.217.212.18",
+    "55 shadowsocks 34.253.222.125",
+    "56 shadowsocks 3.123.6.66",
+    "57 vmess planb.mojcn.com.linuxlh.xin",
+    "58 trojan 51.91.11.29",
+    "59 shadowsocks 34.244.187.159",
+    "60 hysteria2 66.42.62.253",
+    "61 shadowsocks 163.8.44.9",
+    "62 shadowsocks 3.252.124.239",
+    "63 shadowsocks 156.67.120.205",
+    "64 shadowsocks 82.38.31.205",
+    "65 vmess ce0gedpxwou6cqon.v.3dns.vip",
+    "66 shadowsocks 3.251.64.206",
+    "67 vmess US032021.ssgreen.org",
+    "68 vmess 93.177.115.78",
+    "69 shadowsocks 8.211.14.247",
+    "70 shadowsocks 82.38.31.203",
+    "71 vmess 185.19.33.15",
+    "72 shadowsocks 168.222.66.9",
+    "73 shadowsocks 51.44.165.46",
+    "74 vmess 104.19.38.62",
+    "75 shadowsocks 13.38.77.58",
+    "76 vmess 172.67.70.22",
+    "77 vmess 95.85.233.138",
+    "78 shadowsocks 47.254.183.65",
+    "79 shadowsocks 13.40.45.212",
+    "80 vmess 129.150.61.136"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "3m",
    "tolerance": 80
   },
   {
+   "type": "shadowsocks",
+   "server": "15.188.147.219",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=",
+   "tag": "01 shadowsocks 15.188.147.219"
+  },
+  {
    "type": "vmess",
-   "server": "91.107.147.12",
-   "server_port": 28148,
-   "uuid": "91636939-4fc1-41e4-8ba0-b851bebc92dd",
+   "server": "104.21.53.12",
+   "server_port": 443,
+   "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
    "security": "auto",
-   "alter_id": 0,
+   "alter_id": 1,
    "packet_encoding": "xudp",
-   "tag": "01 vmess 91.107.147.12"
+   "transport": {
+    "type": "ws",
+    "path": "linkvws",
+    "headers": {
+     "Host": "ophelia.mom"
+    }
+   },
+   "tls": {
+    "enabled": true,
+    "server_name": "ophelia.mom"
+   },
+   "tag": "02 vmess 104.21.53.12"
   },
   {
    "type": "shadowsocks",
-   "server": "43.154.98.199",
-   "server_port": 18888,
-   "method": "chacha20-ietf-poly1305",
-   "password": "4b6bc6ca5a8dc860",
-   "tag": "02 shadowsocks 43.154.98.199"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "206.1.103.22",
-   "server_port": 44364,
+   "server": "206.1.103.120",
+   "server_port": 24374,
    "method": "2022-blake3-aes-256-gcm",
-   "password": "Bz8UfpIg1mfq1NKzWJHCqMJKnir+XnFlmg66uhQwadg=:2uDsVU+xNw+1DgHOubNVu5OfnYH8VjSvft2LptD0tEE=",
-   "tag": "03 shadowsocks 206.1.103.22"
+   "password": "hEzBZw+S3SFV5kRjyKhvnfu7NASZXlfkzCosaqj+ios=:6G4o78umabIAHWtUS/wvWmT8EGLQ1FZkQ7M0iB04SAg=",
+   "tag": "03 shadowsocks 206.1.103.120"
+  },
+  {
+   "type": "trojan",
+   "server": "51.83.186.142",
+   "server_port": 443,
+   "password": "555034c8-6420-45d0-893c-905c02342150",
+   "tls": {
+    "enabled": true,
+    "server_name": "pl1.trojanvh.xyz"
+   },
+   "tag": "04 trojan 51.83.186.142"
   },
   {
    "type": "vmess",
-   "server": "109.70.74.113",
-   "server_port": 30553,
-   "uuid": "cdfac13c-ffce-4288-906e-5927ab7bff98",
-   "security": "auto",
-   "alter_id": 0,
-   "packet_encoding": "xudp",
-   "tag": "04 vmess 109.70.74.113"
-  },
-  {
-   "type": "vmess",
-   "server": "38.107.226.154",
+   "server": "186.190.215.48",
    "server_port": 1270,
    "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
    "security": "auto",
@@ -266,39 +278,32 @@
     "enabled": true,
     "server_name": "xmfhlpy.com"
    },
-   "tag": "05 vmess 38.107.226.154"
+   "tag": "05 vmess 186.190.215.48"
   },
   {
-   "type": "shadowsocks",
-   "server": "8.220.81.25",
+   "type": "vmess",
+   "server": "134.195.196.211",
+   "server_port": 18000,
+   "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "tag": "06 vmess 134.195.196.211"
+  },
+  {
+   "type": "trojan",
+   "server": "104.16.174.46",
    "server_port": 443,
-   "method": "2022-blake3-chacha20-poly1305",
-   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-   "tag": "06 shadowsocks 8.220.81.25"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "147.90.31.18",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-   "tag": "07 shadowsocks 147.90.31.18"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "43.160.157.206",
-   "server_port": 18888,
-   "method": "chacha20-ietf-poly1305",
-   "password": "4b6bc6ca5a8dc860",
-   "tag": "08 shadowsocks 43.160.157.206"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "38.86.135.36",
-   "server_port": 8881,
-   "method": "aes-256-gcm",
-   "password": "kDWvXYZoTBcGkC4",
-   "tag": "09 shadowsocks 38.86.135.36"
+   "password": "humanity",
+   "transport": {
+    "type": "ws",
+    "path": "/assignment"
+   },
+   "tls": {
+    "enabled": true,
+    "server_name": "www.ignitelimit.com"
+   },
+   "tag": "07 trojan 104.16.174.46"
   },
   {
    "type": "shadowsocks",
@@ -306,342 +311,11 @@
    "server_port": 443,
    "method": "2022-blake3-chacha20-poly1305",
    "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=",
-   "tag": "10 shadowsocks 15.188.83.36"
+   "tag": "08 shadowsocks 15.188.83.36"
   },
   {
    "type": "vmess",
-   "server": "102.177.189.101",
-   "server_port": 443,
-   "uuid": "8f74ec8a-971c-11ed-a8fc-0242ac120002",
-   "security": "auto",
-   "alter_id": 0,
-   "packet_encoding": "xudp",
-   "transport": {
-    "type": "ws",
-    "path": "/4fc128ce-4845-11f0-a948-6a75f667b472",
-    "headers": {
-     "Host": "4fc128ce-4845-11f0-a948-6a75f667b472.ShomaParvazRoYadetonNist-BypassIsHere.lat"
-    },
-    "max_early_data": 2365,
-    "early_data_header_name": "Sec-WebSocket-Protocol"
-   },
-   "tls": {
-    "enabled": true,
-    "server_name": "4fc128ce-4845-11f0-a948-6a75f667b472.ShomaParvazRoYadetonNist-BypassIsHere.lat",
-    "alpn": [
-     "h2",
-     "http/1.1"
-    ],
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   },
-   "tag": "11 vmess 102.177.189.101"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "156.67.120.205",
-   "server_port": 51628,
-   "method": "chacha20-ietf-poly1305",
-   "password": "29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF",
-   "tag": "12 shadowsocks 156.67.120.205"
-  },
-  {
-   "type": "vless",
-   "server": "216.106.187.170",
-   "server_port": 443,
-   "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "kuruish.org",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   },
-   "tag": "13 vless 216.106.187.170"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "54.39.96.233",
-   "server_port": 8080,
-   "method": "chacha20-ietf-poly1305",
-   "password": "2cvhpvdg4x7mvbps",
-   "tag": "14 shadowsocks 54.39.96.233"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "206.1.103.111",
-   "server_port": 37453,
-   "method": "2022-blake3-aes-256-gcm",
-   "password": "P1SsoUJc3BZyjXXGNkd+xW/qAu9pNil2ULiuBoo8noo=:89cA3i03z3XDJwxxiepM8QEbqTd+0dBVe7/Xxa/RzPc=",
-   "tag": "15 shadowsocks 206.1.103.111"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "130.49.189.158",
-   "server_port": 43558,
-   "method": "chacha20-ietf-poly1305",
-   "password": "0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw=",
-   "tag": "16 shadowsocks 130.49.189.158"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "34.241.13.130",
-   "server_port": 443,
-   "method": "2022-blake3-chacha20-poly1305",
-   "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=",
-   "tag": "17 shadowsocks 34.241.13.130"
-  },
-  {
-   "type": "vmess",
-   "server": "120.48.133.162",
-   "server_port": 10086,
-   "uuid": "fde10e39-48bb-4dcf-b3ba-71d711323a54",
-   "security": "auto",
-   "alter_id": 0,
-   "packet_encoding": "xudp",
-   "transport": {
-    "type": "ws",
-    "path": "/"
-   },
-   "tag": "18 vmess 120.48.133.162"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "134.195.196.231",
-   "server_port": 3306,
-   "method": "aes-256-gcm",
-   "password": "Y6R9pAtvxxzmGC",
-   "tag": "19 shadowsocks 134.195.196.231"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "18.185.110.115",
-   "server_port": 443,
-   "method": "2022-blake3-chacha20-poly1305",
-   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-   "tag": "20 shadowsocks 18.185.110.115"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "18.130.98.49",
-   "server_port": 443,
-   "method": "2022-blake3-chacha20-poly1305",
-   "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=",
-   "tag": "21 shadowsocks 18.130.98.49"
-  },
-  {
-   "type": "vmess",
-   "server": "206.1.101.206",
-   "server_port": 34405,
-   "uuid": "1940fac2-2d1b-4330-aebd-69a29271688e",
-   "security": "auto",
-   "alter_id": 0,
-   "packet_encoding": "xudp",
-   "tag": "22 vmess 206.1.101.206"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "51.77.53.200",
-   "server_port": 5001,
-   "method": "aes-256-gcm",
-   "password": "Y6R9pAtvxxzmGC",
-   "tag": "23 shadowsocks 51.77.53.200"
-  },
-  {
-   "type": "vmess",
-   "server": "5.101.122.59",
-   "server_port": 443,
-   "uuid": "db50a20e-7ff5-4e70-948f-17cc9ca7c154",
-   "security": "auto",
-   "alter_id": 0,
-   "packet_encoding": "xudp",
-   "transport": {
-    "type": "ws",
-    "path": "/api/v1/gpu-stream/socket",
-    "headers": {
-     "Host": "renderer-stream-2-62.mirra.now"
-    }
-   },
-   "tls": {
-    "enabled": true,
-    "server_name": "renderer-stream-2-62.mirra.now"
-   },
-   "tag": "24 vmess 5.101.122.59"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "34.244.187.159",
-   "server_port": 443,
-   "method": "2022-blake3-chacha20-poly1305",
-   "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=",
-   "tag": "25 shadowsocks 34.244.187.159"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "15.188.78.80",
-   "server_port": 443,
-   "method": "2022-blake3-chacha20-poly1305",
-   "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=",
-   "tag": "26 shadowsocks 15.188.78.80"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "18.196.63.49",
-   "server_port": 443,
-   "method": "2022-blake3-chacha20-poly1305",
-   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-   "tag": "27 shadowsocks 18.196.63.49"
-  },
-  {
-   "type": "vmess",
-   "server": "104.17.0.1",
-   "server_port": 2083,
-   "uuid": "ac251237-576f-40c8-a543-554960c958b1",
-   "security": "auto",
-   "alter_id": 0,
-   "packet_encoding": "xudp",
-   "transport": {
-    "type": "ws",
-    "path": "/or3",
-    "headers": {
-     "Host": "or3.sfacg.uk"
-    }
-   },
-   "tls": {
-    "enabled": true,
-    "server_name": "or3.sfacg.uk"
-   },
-   "tag": "28 vmess 104.17.0.1"
-  },
-  {
-   "type": "vmess",
-   "server": "v2p-us-d.ywandy.top",
-   "server_port": 9444,
-   "uuid": "b831381d-6324-4d53-ad4f-8cda48b30811",
-   "security": "auto",
-   "alter_id": 0,
-   "packet_encoding": "xudp",
-   "transport": {
-    "type": "ws",
-    "path": "/blog"
-   },
-   "tls": {
-    "enabled": true,
-    "server_name": "v2p-us-d.ywandy.top"
-   },
-   "tag": "29 vmess v2p-us-d.ywandy.top"
-  },
-  {
-   "type": "vmess",
-   "server": "104.21.91.254",
-   "server_port": 443,
-   "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
-   "security": "auto",
-   "alter_id": 0,
-   "packet_encoding": "xudp",
-   "transport": {
-    "type": "ws",
-    "path": "linkvws",
-    "headers": {
-     "Host": "waynn.makeup"
-    }
-   },
-   "tls": {
-    "enabled": true,
-    "server_name": "waynn.makeup"
-   },
-   "tag": "30 vmess 104.21.91.254"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "20.164.205.35",
-   "server_port": 443,
-   "method": "chacha20-ietf-poly1305",
-   "password": "0JtCfjPIHnLCzDia",
-   "tag": "31 shadowsocks 20.164.205.35"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "54.36.174.134",
-   "server_port": 443,
-   "method": "chacha20-ietf-poly1305",
-   "password": "8zw5j9h",
-   "tag": "32 shadowsocks 54.36.174.134"
-  },
-  {
-   "type": "vmess",
-   "server": "165.140.217.14",
-   "server_port": 443,
-   "uuid": "b65a2d69-5634-42a2-e4be-54e8a6176900",
-   "security": "auto",
-   "alter_id": 0,
-   "packet_encoding": "xudp",
-   "tag": "33 vmess 165.140.217.14"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "54.194.31.254",
-   "server_port": 443,
-   "method": "2022-blake3-chacha20-poly1305",
-   "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=",
-   "tag": "34 shadowsocks 54.194.31.254"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "207.210.125.9",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-   "tag": "35 shadowsocks 207.210.125.9"
-  },
-  {
-   "type": "vmess",
-   "server": "103.127.243.60",
-   "server_port": 55386,
-   "uuid": "22d4ef9c-b269-4f82-9f59-6c2c0d8ce16d",
-   "security": "auto",
-   "alter_id": 0,
-   "packet_encoding": "xudp",
-   "transport": {
-    "type": "http",
-    "path": "/"
-   },
-   "tag": "36 vmess 103.127.243.60"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "172.104.231.229",
-   "server_port": 8443,
-   "method": "2022-blake3-aes-256-gcm",
-   "password": "8Ez+SVFUh2KtF/KtSsf/NI8LPw1R6vA8jbV1WesEVcY=:xALPnQ4lrtg4dyGGhgP9eReyi9BsT18UjGQckcg1RkM=",
-   "tag": "37 shadowsocks 172.104.231.229"
-  },
-  {
-   "type": "hysteria2",
-   "server": "181.214.99.162",
-   "server_port": 35000,
-   "password": "b4bd0613-ff7c-4f2f-954d-185915e6ddad",
-   "obfs": {
-    "type": "salamander",
-    "password": "@JavidnamanIran-Javid-SHAH-KingRezaPahlavi"
-   },
-   "tls": {
-    "enabled": true,
-    "server_name": "api.kermanshahi.org",
-    "alpn": [
-     "h3"
-    ],
-    "insecure": true
-   },
-   "tag": "38 hysteria2 181.214.99.162"
-  },
-  {
-   "type": "vmess",
-   "server": "190.93.246.41",
+   "server": "104.31.16.35",
    "server_port": 443,
    "uuid": "824c58b1-65ba-4680-a609-663a000dbb92",
    "security": "auto",
@@ -653,9 +327,9 @@
    },
    "tls": {
     "enabled": true,
-    "server_name": "190.93.246.41"
+    "server_name": "104.31.16.35"
    },
-   "tag": "39 vmess 190.93.246.41"
+   "tag": "09 vmess 104.31.16.35"
   },
   {
    "type": "shadowsocks",
@@ -663,143 +337,49 @@
    "server_port": 443,
    "method": "2022-blake3-chacha20-poly1305",
    "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=",
-   "tag": "40 shadowsocks 13.135.250.89"
-  },
-  {
-   "type": "vmess",
-   "server": "mix2.998998.best",
-   "server_port": 443,
-   "uuid": "5504eaa8-1395-402f-8e0e-75ecd762e627",
-   "security": "auto",
-   "alter_id": 0,
-   "packet_encoding": "xudp",
-   "transport": {
-    "type": "ws",
-    "path": "/rthiugoyretdsuigg",
-    "headers": {
-     "Host": "server10.9966338.xyz"
-    }
-   },
-   "tls": {
-    "enabled": true,
-    "server_name": "server10.9966338.xyz"
-   },
-   "tag": "41 vmess mix2.998998.best"
-  },
-  {
-   "type": "vmess",
-   "server": "akhtlal-2.povrak.ir",
-   "server_port": 50407,
-   "uuid": "6df4f26a-258a-4a58-bf45-cb6091277e36",
-   "security": "auto",
-   "alter_id": 0,
-   "packet_encoding": "xudp",
-   "tag": "42 vmess akhtlal-2.povrak.ir"
-  },
-  {
-   "type": "hysteria2",
-   "server": "2a0f:5707:aaf1:11a6::1",
-   "server_port": 36264,
-   "password": "VPNJEy",
-   "obfs": {
-    "type": "salamander",
-    "password": "Telegram@vpnjey"
-   },
-   "tls": {
-    "enabled": true,
-    "server_name": "de2.jey.cc.cd",
-    "alpn": [
-     "h3"
-    ],
-    "insecure": true
-   },
-   "tag": "43 hysteria2 2a0f:5707:aaf1:11a6::1"
-  },
-  {
-   "type": "vless",
-   "server": "80.249.131.7",
-   "server_port": 443,
-   "uuid": "d4e4c02a-d969-47a6-ba0f-3d433fdac206",
-   "flow": "xtls-rprx-vision",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "wa.sfasti.ru",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "J_jQq9-SWQZjiMhuPaFV7V2MaJ4pkKgVRaz7x6tmvy8",
-     "short_id": "16895459a2c7768d"
-    }
-   },
-   "tag": "44 vless 80.249.131.7"
+   "tag": "10 shadowsocks 13.135.250.89"
   },
   {
    "type": "shadowsocks",
-   "server": "108.129.118.103",
+   "server": "3.71.52.145",
    "server_port": 443,
    "method": "2022-blake3-chacha20-poly1305",
-   "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=",
-   "tag": "45 shadowsocks 108.129.118.103"
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+   "tag": "11 shadowsocks 3.71.52.145"
   },
   {
-   "type": "shadowsocks",
-   "server": "139.162.132.4",
-   "server_port": 52731,
-   "method": "2022-blake3-aes-256-gcm",
-   "password": "yhutugmb7QVs2Q21vak+DNblWKqxqLVo8T6414ZiiSE=:RLiwXstwjwcTSNd04418zT9CMlnL1UypT7/NGkaw3Rk=",
-   "tag": "46 shadowsocks 139.162.132.4"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "us1.ssocks.xyz",
-   "server_port": 2087,
-   "method": "chacha20-ietf-poly1305",
-   "password": "9QcqEDE49hS6CORx",
-   "tag": "47 shadowsocks us1.ssocks.xyz"
-  },
-  {
-   "type": "vless",
-   "server": "104.19.229.21",
+   "type": "vmess",
+   "server": "172.67.194.234",
    "server_port": 2095,
-   "uuid": "ed809ef1-338d-4355-b9e8-2de0e522202f",
-   "packet_encoding": "xudp",
-   "transport": {
-    "type": "httpupgrade",
-    "path": "/",
-    "host": "xn--alspeedtest.net.onlinewebsite24.ir"
-   },
-   "tag": "48 vless 104.19.229.21"
-  },
-  {
-   "type": "vmess",
-   "server": "dashboard.ojestore.top",
-   "server_port": 5381,
-   "uuid": "9658a9bf-3c31-43a3-beaa-559d3936b6f6",
-   "security": "auto",
-   "alter_id": 0,
-   "packet_encoding": "xudp",
-   "tag": "49 vmess dashboard.ojestore.top"
-  },
-  {
-   "type": "vmess",
-   "server": "8ggixlxj2bf9.dop69.com",
-   "server_port": 8080,
-   "uuid": "2f28bb4b-5322-4cfd-9627-e52205c5e052",
+   "uuid": "417d27fb-cb93-3bd8-9bf7-71cd91319821",
    "security": "auto",
    "alter_id": 0,
    "packet_encoding": "xudp",
    "transport": {
     "type": "ws",
-    "path": "/",
-    "headers": {
-     "Host": "rt.orvexa.ir"
-    }
+    "path": "/hgcefomn"
    },
-   "tag": "50 vmess 8ggixlxj2bf9.dop69.com"
+   "tag": "12 vmess 172.67.194.234"
+  },
+  {
+   "type": "vmess",
+   "server": "109.70.74.135",
+   "server_port": 20402,
+   "uuid": "94c7e13b-24e9-436f-88d8-8d471debb5a2",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "tag": "13 vmess 109.70.74.135"
+  },
+  {
+   "type": "vmess",
+   "server": "109.70.74.113",
+   "server_port": 30553,
+   "uuid": "cdfac13c-ffce-4288-906e-5927ab7bff98",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "tag": "14 vmess 109.70.74.113"
   },
   {
    "type": "shadowsocks",
@@ -807,88 +387,277 @@
    "server_port": 443,
    "method": "2022-blake3-chacha20-poly1305",
    "password": "BP1iKraGsh6AGVVqWWymOzJGqjWmRyFrOtZBe+vA+Lo=",
-   "tag": "51 shadowsocks 54.77.246.189"
+   "tag": "15 shadowsocks 54.77.246.189"
   },
   {
    "type": "vmess",
-   "server": "64.204.147.213",
-   "server_port": 11371,
+   "server": "198.41.212.122",
+   "server_port": 443,
+   "uuid": "f33957e8-372e-4fba-99ed-f4db32cce9e5",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "transport": {
+    "type": "ws",
+    "path": "/ray",
+    "headers": {
+     "Host": "fr2.cfcdn4.xyz"
+    }
+   },
+   "tls": {
+    "enabled": true,
+    "server_name": "fr2.cfcdn4.xyz"
+   },
+   "tag": "16 vmess 198.41.212.122"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "15.237.40.53",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=",
+   "tag": "17 shadowsocks 15.237.40.53"
+  },
+  {
+   "type": "vmess",
+   "server": "216.122.186.26",
+   "server_port": 1270,
    "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
    "security": "auto",
    "alter_id": 0,
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "xmfhlpy.com",
+    "server_name": "xmfhlpy.com"
+   },
+   "tag": "18 vmess 216.122.186.26"
+  },
+  {
+   "type": "vmess",
+   "server": "haa.dashuai.cyou",
+   "server_port": 45054,
+   "uuid": "45048c5c-9aaa-4e43-a990-bb887672609a",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "tag": "19 vmess haa.dashuai.cyou"
+  },
+  {
+   "type": "vmess",
+   "server": "u2frxj0g13vdi0wo.v.3dns.vip",
+   "server_port": 443,
+   "uuid": "f23bb427-c1f9-4373-876c-2f43e9f790f3",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "transport": {
+    "type": "ws",
+    "path": "/ws-vmess",
+    "headers": {
+     "Host": "U2FRxj0G13vDI0Wo.v.3dns.vip"
+    }
+   },
+   "tls": {
+    "enabled": true,
+    "server_name": "U2FRxj0G13vDI0Wo.v.3dns.vip"
+   },
+   "tag": "20 vmess u2frxj0g13vdi0wo.v.3dns.vip"
+  },
+  {
+   "type": "hysteria2",
+   "server": "216.73.157.142",
+   "server_port": 443,
+   "password": "74bec046f0004aa5bc280ecc4ab50465",
+   "obfs": {
+    "type": "salamander",
+    "password": "qrl-03E8Q6JaUlAkOPHXQBwN"
+   },
+   "tls": {
+    "enabled": true,
+    "server_name": "216.73.157.142",
+    "alpn": [
+     "h3"
+    ]
+   },
+   "tag": "21 hysteria2 216.73.157.142"
+  },
+  {
+   "type": "vmess",
+   "server": "88.198.91.100",
+   "server_port": 443,
+   "uuid": "cd14445a-a30a-4973-b68a-0437a9379b2c",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "tag": "22 vmess 88.198.91.100"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "51.68.206.229",
+   "server_port": 8080,
+   "method": "aes-256-gcm",
+   "password": "KixLvKzwjekG00rm",
+   "tag": "23 shadowsocks 51.68.206.229"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "38.114.114.67",
+   "server_port": 3306,
+   "method": "aes-256-gcm",
+   "password": "Y6R9pAtvxxzmGC",
+   "tag": "24 shadowsocks 38.114.114.67"
+  },
+  {
+   "type": "vmess",
+   "server": "38.22.17.64",
+   "server_port": 1270,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "38.22.17.64"
+   },
+   "tag": "25 vmess 38.22.17.64"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "47.245.180.177",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+   "tag": "26 shadowsocks 47.245.180.177"
+  },
+  {
+   "type": "vmess",
+   "server": "172.67.164.123",
+   "server_port": 443,
+   "uuid": "c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "transport": {
+    "type": "ws",
+    "path": "/AUIKN8AU"
+   },
+   "tls": {
+    "enabled": true,
+    "server_name": "172.67.164.123"
+   },
+   "tag": "27 vmess 172.67.164.123"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "18.133.222.237",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=",
+   "tag": "28 shadowsocks 18.133.222.237"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "52.215.77.131",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=",
+   "tag": "29 shadowsocks 52.215.77.131"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "172.99.188.99",
+   "server_port": 5004,
+   "method": "aes-256-gcm",
+   "password": "g5MeD6Ft3CWlJId",
+   "tag": "30 shadowsocks 172.99.188.99"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "3.8.237.6",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=",
+   "tag": "31 shadowsocks 3.8.237.6"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "35.180.57.195",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=",
+   "tag": "32 shadowsocks 35.180.57.195"
+  },
+  {
+   "type": "vmess",
+   "server": "104.31.16.28",
+   "server_port": 80,
+   "uuid": "8abe9496-5e24-4e49-b566-dcf86116017d",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "transport": {
+    "type": "ws",
+    "path": "/i99LgvSaslbsPLLQQ7j6Z"
+   },
+   "tag": "33 vmess 104.31.16.28"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "3.65.199.234",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+   "tag": "34 shadowsocks 3.65.199.234"
+  },
+  {
+   "type": "vless",
+   "server": "45.145.56.45",
+   "server_port": 443,
+   "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+   "packet_encoding": "xudp",
+   "transport": {
+    "type": "grpc",
+    "service_name": ""
+   },
+   "tls": {
+    "enabled": true,
+    "server_name": "45.145.56.78",
+    "alpn": [
+     "http/1.1"
+    ],
+    "utls": {
+     "enabled": true,
+     "fingerprint": "edge"
+    }
+   },
+   "tag": "35 vless 45.145.56.45"
+  },
+  {
+   "type": "vmess",
+   "server": "defe.sync-bridge.ir",
+   "server_port": 443,
+   "uuid": "386c5322-48aa-4fc1-814f-2ff6c34d77e0",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "transport": {
+    "type": "httpupgrade",
+    "path": "/channel@VPNine1",
+    "host": "defe.sync-bridge.ir"
+   },
+   "tls": {
+    "enabled": true,
+    "server_name": "defe.sync-bridge.ir",
+    "alpn": [
+     "h2",
+     "http/1.1"
+    ],
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
     }
    },
-   "tag": "52 vmess 64.204.147.213"
-  },
-  {
-   "type": "hysteria2",
-   "server": "128.140.7.223",
-   "server_port": 30000,
-   "password": "71rv8razg7dylovi",
-   "obfs": {
-    "type": "salamander",
-    "password": "ovhugc2itg9w5jyx"
-   },
-   "tls": {
-    "enabled": true,
-    "server_name": "dash.mahdighofran.xyz",
-    "alpn": [
-     "h3"
-    ]
-   },
-   "tag": "53 hysteria2 128.140.7.223"
-  },
-  {
-   "type": "vmess",
-   "server": "nldirect.mehchannel.ir",
-   "server_port": 2095,
-   "uuid": "923983f6-fe1e-496c-ae0a-c669c8703ef3",
-   "security": "auto",
-   "alter_id": 0,
-   "packet_encoding": "xudp",
-   "tag": "54 vmess nldirect.mehchannel.ir"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "82.38.31.203",
-   "server_port": 8080,
-   "method": "chacha20-ietf-poly1305",
-   "password": "k1dBOmOB4oqi7Ump37a1bQ",
-   "tag": "55 shadowsocks 82.38.31.203"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "213.183.59.211",
-   "server_port": 9060,
-   "method": "aes-256-cfb",
-   "password": "ueLXVkvh4hckhErQ",
-   "tag": "56 shadowsocks 213.183.59.211"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "138.124.90.40",
-   "server_port": 40374,
-   "method": "2022-blake3-aes-256-gcm",
-   "password": "eRkyDNHEJODVfPq0RD/nENW8FDSYGZngm3nRSO2aPqI=:sz9AuStUkPobl1YlyuqVhEx7K2B1IV7K0+bZ+mvRVH0=",
-   "tag": "57 shadowsocks 138.124.90.40"
-  },
-  {
-   "type": "trojan",
-   "server": "185.126.238.84",
-   "server_port": 443,
-   "password": "UexGnX2+RhN8PB6GMyUL-8fNYvR1=JBzxm",
-   "tls": {
-    "enabled": true,
-    "server_name": "185.126.238.84"
-   },
-   "tag": "58 trojan 185.126.238.84"
+   "tag": "36 vmess defe.sync-bridge.ir"
   },
   {
    "type": "hysteria2",
@@ -907,19 +676,35 @@
     ],
     "insecure": true
    },
-   "tag": "59 hysteria2 hhhhh.apruxdomain.lol"
+   "tag": "37 hysteria2 hhhhh.apruxdomain.lol"
   },
   {
    "type": "shadowsocks",
-   "server": "35.181.49.158",
+   "server": "47.254.167.157",
    "server_port": 443,
    "method": "2022-blake3-chacha20-poly1305",
-   "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=",
-   "tag": "60 shadowsocks 35.181.49.158"
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+   "tag": "38 shadowsocks 47.254.167.157"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "185.215.132.18",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "tag": "39 shadowsocks 185.215.132.18"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "185.176.204.18",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "tag": "40 shadowsocks 185.176.204.18"
   },
   {
    "type": "vmess",
-   "server": "163.8.44.17",
+   "server": "217.217.212.17",
    "server_port": 1270,
    "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
    "security": "auto",
@@ -929,209 +714,451 @@
     "enabled": true,
     "server_name": "xmfhlpy.com"
    },
-   "tag": "61 vmess 163.8.44.17"
+   "tag": "41 vmess 217.217.212.17"
   },
   {
    "type": "shadowsocks",
-   "server": "3.251.98.238",
-   "server_port": 443,
-   "method": "2022-blake3-chacha20-poly1305",
-   "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=",
-   "tag": "62 shadowsocks 3.251.98.238"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "108.129.166.24",
-   "server_port": 443,
-   "method": "2022-blake3-chacha20-poly1305",
-   "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=",
-   "tag": "63 shadowsocks 108.129.166.24"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "216.106.178.169",
-   "server_port": 19999,
+   "server": "172.99.190.61",
+   "server_port": 6379,
    "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-   "tag": "64 shadowsocks 216.106.178.169"
+   "password": "zDNVedRFPQexG9v",
+   "tag": "42 shadowsocks 172.99.190.61"
   },
   {
-   "type": "shadowsocks",
-   "server": "57.131.21.102",
-   "server_port": 8080,
-   "method": "chacha20-ietf-poly1305",
-   "password": "8e4c3isovw8pjng4",
-   "tag": "65 shadowsocks 57.131.21.102"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "167.88.63.59",
-   "server_port": 8080,
-   "method": "aes-256-gcm",
-   "password": "KixLvKzwjekG00rm",
-   "tag": "66 shadowsocks 167.88.63.59"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "3.73.128.124",
+   "type": "vmess",
+   "server": "mlnoydrettwe-production.up.railway.app",
    "server_port": 443,
-   "method": "2022-blake3-chacha20-poly1305",
-   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-   "tag": "67 shadowsocks 3.73.128.124"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "35.180.57.195",
-   "server_port": 443,
-   "method": "2022-blake3-chacha20-poly1305",
-   "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=",
-   "tag": "68 shadowsocks 35.180.57.195"
-  },
-  {
-   "type": "vmess",
-   "server": "206.1.98.53",
-   "server_port": 2053,
-   "uuid": "8020664a-510d-40f3-b111-0d277bda9ed7",
-   "security": "auto",
-   "alter_id": 0,
-   "packet_encoding": "xudp",
-   "tag": "69 vmess 206.1.98.53"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "54.77.72.192",
-   "server_port": 443,
-   "method": "2022-blake3-chacha20-poly1305",
-   "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=",
-   "tag": "70 shadowsocks 54.77.72.192"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "20.164.203.152",
-   "server_port": 443,
-   "method": "chacha20-ietf-poly1305",
-   "password": "96muRKCsOr3X3uz3",
-   "tag": "71 shadowsocks 20.164.203.152"
-  },
-  {
-   "type": "vmess",
-   "server": "13.140.90.123",
-   "server_port": 27232,
-   "uuid": "923eab63-8c92-45ac-a15c-4acc4a9f244f",
-   "security": "auto",
-   "alter_id": 0,
-   "packet_encoding": "xudp",
-   "tag": "72 vmess 13.140.90.123"
-  },
-  {
-   "type": "vless",
-   "server": "191.217.215.186",
-   "server_port": 2053,
-   "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
-   "flow": "xtls-rprx-vision",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "191.217.215.186",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
-    }
-   },
-   "tag": "73 vless 191.217.215.186"
-  },
-  {
-   "type": "vmess",
-   "server": "91.228.186.109",
-   "server_port": 40910,
-   "uuid": "e3a5832e-a126-4961-b7d2-1cad6773af00",
-   "security": "auto",
-   "alter_id": 0,
-   "packet_encoding": "xudp",
-   "tag": "74 vmess 91.228.186.109"
-  },
-  {
-   "type": "vless",
-   "server": "178.208.186.7",
-   "server_port": 52014,
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "flow": "xtls-rprx-vision",
-   "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "cloudflare.com",
-    "reality": {
-     "enabled": true,
-     "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-     "short_id": "d4b7e8c1a9f2b3e5"
-    },
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   },
-   "tag": "75 vless 178.208.186.7"
-  },
-  {
-   "type": "vmess",
-   "server": "109.70.74.202",
-   "server_port": 54668,
-   "uuid": "d9a334a2-0d27-4a52-9bcc-072d925b256f",
-   "security": "auto",
-   "alter_id": 0,
-   "packet_encoding": "xudp",
-   "tag": "76 vmess 109.70.74.202"
-  },
-  {
-   "type": "vmess",
-   "server": "165.154.195.38",
-   "server_port": 35034,
-   "uuid": "959a8caf-4cea-43d0-a548-3628e7ddfafc",
-   "security": "auto",
-   "alter_id": 0,
-   "packet_encoding": "xudp",
-   "tag": "77 vmess 165.154.195.38"
-  },
-  {
-   "type": "vmess",
-   "server": "104.21.230.50",
-   "server_port": 80,
-   "uuid": "7022982f-da4c-48c9-c660-b2315abdcf7e",
+   "uuid": "d162c6a8-ba2a-4112-bf21-b64f9cf15310",
    "security": "auto",
    "alter_id": 0,
    "packet_encoding": "xudp",
    "transport": {
     "type": "ws",
-    "path": "/&Telegram🇨🇳",
+    "path": "/api/ru6xgp",
     "headers": {
-     "Host": "a.prapt4.ir"
-    },
-    "max_early_data": 2048,
-    "early_data_header_name": "Sec-WebSocket-Protocol"
+     "Host": "mlnoydrettwe-production.up.railway.app"
+    }
    },
-   "tag": "78 vmess 104.21.230.50"
+   "tls": {
+    "enabled": true,
+    "server_name": "mlnoydrettwe-production.up.railway.app",
+    "alpn": [
+     "http/1.1"
+    ],
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   },
+   "tag": "43 vmess mlnoydrettwe-production.up.railway.app"
   },
   {
    "type": "vmess",
-   "server": "lk2w7xz-g05.jp06-jz-vm0.entry.fr0528.art",
-   "server_port": 28787,
-   "uuid": "8ba17b4b-600f-34d1-b082-548a7bc05d1e",
+   "server": "alman.asasin6.ir",
+   "server_port": 110,
+   "uuid": "4fcdbb54-17bf-41e2-8879-1d708a02cfdd",
    "security": "auto",
-   "alter_id": 1,
+   "alter_id": 0,
    "packet_encoding": "xudp",
-   "tls": {
-    "enabled": true,
-    "server_name": "lk2w7xz-g05.jp06-jz-vm0.entry.fr0528.art"
-   },
-   "tag": "79 vmess lk2w7xz-g05.jp06-jz-vm0.entry.fr0528.art"
+   "tag": "44 vmess alman.asasin6.ir"
   },
   {
    "type": "shadowsocks",
-   "server": "185.93.68.214",
-   "server_port": 2053,
-   "method": "2022-blake3-aes-128-gcm",
-   "password": "E5W+0sixBIscvIY9np/bpw==:cCJCY4W6+uKrFAY9ov92Ww==",
-   "tag": "80 shadowsocks 185.93.68.214"
+   "server": "158.173.199.9",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "tag": "45 shadowsocks 158.173.199.9"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "3.71.77.186",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+   "tag": "46 shadowsocks 3.71.77.186"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "206.1.103.22",
+   "server_port": 44364,
+   "method": "2022-blake3-aes-256-gcm",
+   "password": "Bz8UfpIg1mfq1NKzWJHCqMJKnir+XnFlmg66uhQwadg=:2uDsVU+xNw+1DgHOubNVu5OfnYH8VjSvft2LptD0tEE=",
+   "tag": "47 shadowsocks 206.1.103.22"
+  },
+  {
+   "type": "vmess",
+   "server": "109.70.74.94",
+   "server_port": 54738,
+   "uuid": "f63cb7b4-57bc-4f48-8bcd-e3bb91ad7e03",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "tag": "48 vmess 109.70.74.94"
+  },
+  {
+   "type": "vmess",
+   "server": "irc.jahanstar.sbs",
+   "server_port": 443,
+   "uuid": "2561ba8c-143a-4c89-b7de-9ebea4fb7fc0",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "tag": "49 vmess irc.jahanstar.sbs"
+  },
+  {
+   "type": "trojan",
+   "server": "official.taipeicitygovernment.co.ua",
+   "server_port": 8443,
+   "password": "96983eb4-c8f1-316e-ab00-500014ed3d8b",
+   "tls": {
+    "enabled": true,
+    "server_name": "official.taipeicitygovernment.co.ua"
+   },
+   "tag": "50 trojan official.taipeicitygovernment.co.ua"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "95.155.131.99",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "tag": "51 shadowsocks 95.155.131.99"
+  },
+  {
+   "type": "vmess",
+   "server": "167.88.62.125",
+   "server_port": 1270,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "167.88.62.125"
+   },
+   "tag": "52 vmess 167.88.62.125"
+  },
+  {
+   "type": "vmess",
+   "server": "172.67.191.240",
+   "server_port": 80,
+   "uuid": "92eb32af-ec3c-40d4-ab83-c3df80af64af",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "transport": {
+    "type": "ws",
+    "path": "/"
+   },
+   "tag": "53 vmess 172.67.191.240"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "217.217.212.18",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "tag": "54 shadowsocks 217.217.212.18"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "34.253.222.125",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=",
+   "tag": "55 shadowsocks 34.253.222.125"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "3.123.6.66",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+   "tag": "56 shadowsocks 3.123.6.66"
+  },
+  {
+   "type": "vmess",
+   "server": "planb.mojcn.com.linuxlh.xin",
+   "server_port": 16644,
+   "uuid": "75d8194d-cd07-4690-bb8c-4fdb509eb8ca",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "transport": {
+    "type": "ws",
+    "path": "/",
+    "headers": {
+     "Host": "b1a2e0a36f2740e720c3e722318ea788.mobgslb.tbcache.com"
+    }
+   },
+   "tag": "57 vmess planb.mojcn.com.linuxlh.xin"
+  },
+  {
+   "type": "trojan",
+   "server": "51.91.11.29",
+   "server_port": 80,
+   "password": "e0d44ae7-cb7d-4acc-a8c0-9861a6f5eaad",
+   "tls": {
+    "enabled": true,
+    "server_name": "asriran.com"
+   },
+   "tag": "58 trojan 51.91.11.29"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "34.244.187.159",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=",
+   "tag": "59 shadowsocks 34.244.187.159"
+  },
+  {
+   "type": "hysteria2",
+   "server": "66.42.62.253",
+   "server_port": 443,
+   "password": "lcukeQcjj91y5esgo4RzHjczY4Dv4UJy",
+   "obfs": {
+    "type": "salamander",
+    "password": "DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY"
+   },
+   "tls": {
+    "enabled": true,
+    "server_name": "www.cloudflare.com",
+    "alpn": [
+     "h3"
+    ],
+    "insecure": true
+   },
+   "tag": "60 hysteria2 66.42.62.253"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "163.8.44.9",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "tag": "61 shadowsocks 163.8.44.9"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "3.252.124.239",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=",
+   "tag": "62 shadowsocks 3.252.124.239"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "156.67.120.205",
+   "server_port": 51628,
+   "method": "chacha20-ietf-poly1305",
+   "password": "29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF",
+   "tag": "63 shadowsocks 156.67.120.205"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "82.38.31.205",
+   "server_port": 8080,
+   "method": "chacha20-ietf-poly1305",
+   "password": "k1dBOmOB4oqi7Ump37a1bQ",
+   "tag": "64 shadowsocks 82.38.31.205"
+  },
+  {
+   "type": "vmess",
+   "server": "ce0gedpxwou6cqon.v.3dns.vip",
+   "server_port": 443,
+   "uuid": "f23bb427c1f94373876c2f43e9f790f3",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "transport": {
+    "type": "ws",
+    "path": "/ws-vmess",
+    "headers": {
+     "Host": "ce0gedpxwou6cqon.v.3dns.vip"
+    }
+   },
+   "tls": {
+    "enabled": true,
+    "server_name": "ce0gedpxwou6cqon.v.3dns.vip"
+   },
+   "tag": "65 vmess ce0gedpxwou6cqon.v.3dns.vip"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "3.251.64.206",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=",
+   "tag": "66 shadowsocks 3.251.64.206"
+  },
+  {
+   "type": "vmess",
+   "server": "US032021.ssgreen.org",
+   "server_port": 443,
+   "uuid": "bcb0310d-6a1a-49aa-b6d0-9bcb69805670",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "transport": {
+    "type": "ws",
+    "path": "/wes",
+    "headers": {
+     "Host": "US032021.ssgreen.org"
+    }
+   },
+   "tls": {
+    "enabled": true,
+    "server_name": "US032021.ssgreen.org"
+   },
+   "tag": "67 vmess US032021.ssgreen.org"
+  },
+  {
+   "type": "vmess",
+   "server": "93.177.115.78",
+   "server_port": 11371,
+   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "tls": {
+    "enabled": true,
+    "server_name": "93.177.115.78"
+   },
+   "tag": "68 vmess 93.177.115.78"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "8.211.14.247",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+   "tag": "69 shadowsocks 8.211.14.247"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "82.38.31.203",
+   "server_port": 8080,
+   "method": "chacha20-ietf-poly1305",
+   "password": "k1dBOmOB4oqi7Ump37a1bQ",
+   "tag": "70 shadowsocks 82.38.31.203"
+  },
+  {
+   "type": "vmess",
+   "server": "185.19.33.15",
+   "server_port": 58818,
+   "uuid": "14903f1f-03d5-49c5-8adc-99ab003bb24b",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "tag": "71 vmess 185.19.33.15"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "168.222.66.9",
+   "server_port": 19999,
+   "method": "aes-256-gcm",
+   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+   "tag": "72 shadowsocks 168.222.66.9"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "51.44.165.46",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=",
+   "tag": "73 shadowsocks 51.44.165.46"
+  },
+  {
+   "type": "vmess",
+   "server": "104.19.38.62",
+   "server_port": 2086,
+   "uuid": "29eebb60-b27b-4a9d-bba5-947763d9205e",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "transport": {
+    "type": "ws",
+    "path": "github.com/Alvin9999",
+    "headers": {
+     "Host": "ip005.3196772.xyz"
+    }
+   },
+   "tag": "74 vmess 104.19.38.62"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "13.38.77.58",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=",
+   "tag": "75 shadowsocks 13.38.77.58"
+  },
+  {
+   "type": "vmess",
+   "server": "172.67.70.22",
+   "server_port": 443,
+   "uuid": "c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "transport": {
+    "type": "ws",
+    "path": "/AUIKN8AU"
+   },
+   "tls": {
+    "enabled": true,
+    "server_name": "172.67.70.22"
+   },
+   "tag": "76 vmess 172.67.70.22"
+  },
+  {
+   "type": "vmess",
+   "server": "95.85.233.138",
+   "server_port": 443,
+   "uuid": "db50a20e-7ff5-4e70-948f-17cc9ca7c154",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "transport": {
+    "type": "ws",
+    "path": "/api/v1/gpu-stream/socket",
+    "headers": {
+     "Host": "renderer-stream-2-62.mirra.now"
+    }
+   },
+   "tls": {
+    "enabled": true,
+    "server_name": "renderer-stream-2-62.mirra.now"
+   },
+   "tag": "77 vmess 95.85.233.138"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "47.254.183.65",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+   "tag": "78 shadowsocks 47.254.183.65"
+  },
+  {
+   "type": "shadowsocks",
+   "server": "13.40.45.212",
+   "server_port": 443,
+   "method": "2022-blake3-chacha20-poly1305",
+   "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=",
+   "tag": "79 shadowsocks 13.40.45.212"
+  },
+  {
+   "type": "vmess",
+   "server": "129.150.61.136",
+   "server_port": 53386,
+   "uuid": "32e75662-c1ed-4e8d-f78c-3dcc685cc795",
+   "security": "auto",
+   "alter_id": 0,
+   "packet_encoding": "xudp",
+   "tag": "80 vmess 129.150.61.136"
   },
   {
    "type": "direct",
